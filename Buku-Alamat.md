@@ -74,7 +74,7 @@ List menu merupakan komponen Material Desain untuk menampilkan daftar menu dalam
 2. Pada **app.component.html** 
 ![Screenshot_3](https://user-images.githubusercontent.com/62321033/79349587-957ff380-7f60-11ea-8bf2-6a7f8089c5b4.png)
 
-**7. Dialog Penambahan Alamat**
+**7. Membuat Dialog Penambahan Alamat**
 Untuk menambahkan dialog ikuti langkah berikut:
 1. Menambahkan modul MatDialog, MatFormField, dan MatInput pada **app.module.ts**
 ![Screenshot_1](https://user-images.githubusercontent.com/62321033/79350451-aa10bb80-7f61-11ea-9b21-0e1d2999238d.png)
@@ -86,5 +86,50 @@ Pastikan terminal sudah mengarah pada project Angular. Perintah diatas akan memb
 
 3. Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada **app.module.ts**. Kode baru tersebut adalah:
 ![Screenshot_4](https://user-images.githubusercontent.com/62321033/79350589-daf0f080-7f61-11ea-8c69-f9ec9ba51bcf.png)
-Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada **app.module.ts**.
+
+4. Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada **app.module.ts**.
 ![Screenshot_5](https://user-images.githubusercontent.com/62321033/79350592-db898700-7f61-11ea-95c4-385b58af9f02.png)
+
+5. Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/**tambah-alamat.component.html** buatlah kode HTML berikut:
+![Screenshot_6](https://user-images.githubusercontent.com/62321033/79352416-04ab1700-7f64-11ea-9b44-68825ceaff59.png)
+
+6. Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file **app.component.ts**.
+![Screenshot_7](https://user-images.githubusercontent.com/62321033/79352424-07a60780-7f64-11ea-81da-77c172ec9549.png)
+Perintah diatas memanggil halaman TambahAlamatComponent yang ditampilkan dalam dialog.
+
+7. Menambahkan _trigger_ pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambah perintah **(click)="tambahAlamat()"** pada file **app.component.html**.
+![Screenshot_8](https://user-images.githubusercontent.com/62321033/79352426-083e9e00-7f64-11ea-916c-ba26a7d45db0.png)
+Perintah **(click)="tambahAlamat()"** adalah _trigger_ untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
+
+**8. Membuat Dialog Detail Alamat**
+Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. Ikuti langkah berikut:
+1. Membuat komponen baru dengan menuliskan perintah berikut ini pada terminal.
+_ng generate component detail-alamat_
+Perintah diatas akan menampilkan hasil seperti ini :  
+![Screenshot_1](https://user-images.githubusercontent.com/62321033/79353399-3375bd00-7f65-11ea-8d01-1e9e10b4ae48.png)
+
+2. Menambahkan kode HTML berikut ini pada **detail-alamat.component.html**:
+![Screenshot_2](https://user-images.githubusercontent.com/62321033/79353402-34a6ea00-7f65-11ea-9124-aedf0f6a69f3.png)
+
+3. Menambahkan komponen DetailAlamatComponent pada EntryComponents dalam file **app.module.ts**. (Lihat langkah serupa pada bagian sebelum ini). Tambah juga komponen DetailAlamatComponent pada **app.component.ts** dan buat juga fungsi untuk membuka dialog.
+![Screenshot_3](https://user-images.githubusercontent.com/62321033/79353404-35d81700-7f65-11ea-801b-86ea6a069f2d.png)
+
+4. Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
+![Screenshot_4](https://user-images.githubusercontent.com/62321033/79353407-37094400-7f65-11ea-8639-394b66cdef30.png)
+
+**9. Membuat Dialog Konfirmasi Hapus Data**
+Konfirmasi diperlukan ketika pengguna akan menghapus data. Hal ini dilakukan untuk memastikan bahwa pengguna benar-benar akan menghapus data, bukan disebabkan karena ketidaksengajaan menekan tombol hapus data. Pada kasus ini kita akan membuat konfirmasi menggunaka MatDialog. Ikuti langkah berikut ini : 
+1. Membuat komponen dialog-konfirmasi menggunakan perintah berikut. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular.
+_ng g c dialog-konfirmasi_
+Perintah diatas akan menampilkan hasil seperti ini :  
+![Screenshot_1](https://user-images.githubusercontent.com/62321033/79354477-a7649500-7f66-11ea-97c9-81f1dd51376a.png)
+
+2. Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file **app.module.ts**. Import komponen DialogKonfirmasiComponent pada **app.component.ts** dan tambahkan fungsi untuk menampilkan dialog.
+![Screenshot_2](https://user-images.githubusercontent.com/62321033/79354482-a9c6ef00-7f66-11ea-9cd8-44d090d98641.png)
+
+3. Menambahkan kode HTML pada file dialog-konfirmasi/**dialog-konfirmasi.html**.
+![Screenshot_4](https://user-images.githubusercontent.com/62321033/79354520-b64b4780-7f66-11ea-9f6a-b0124c4101c9.png)
+
+4. Menambahkan fungsi konfirmasi() pada dialog-konfirmasi/**dialog-konfirmasi.ts** untuk memberikan nilai true saat pengguna menekan tombol > Ya, Hapus!<.
+![Screenshot_3](https://user-images.githubusercontent.com/62321033/79354489-ab90b280-7f66-11ea-9cda-167e94b72dfd.png)
+
