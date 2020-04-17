@@ -249,6 +249,7 @@ Object `data : any` merupakan variabel yang dapat dibaca pada komponen HTML.
 `{{data.nama}}` akan menampilkan variabel nama yang diperoleh dari list data. Nama atribut pada objek data merupakan nama atribut yang ada pada database.
 
 **16. Memperbarui Data**
+
 Untuk memperbarui data, kita akan menggunakan desain UI yang sama dengan fungsi penambahan data. Kita akan melakukan modifikasi pada file tambah-alamat.component.ts sehingga dapat berfungsi juga untuk melakukan pembaruan data. Lakukan langkah berikut:
 
 1. Membuka file **app.component.html** dan pastikan tombol `Edit Data` sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item _(editAlamat(item))_.
@@ -264,6 +265,7 @@ Variabel `data` akan diisi oleh data detail alamat jika nilai variabel itemData 
 ![Screenshot_4](https://user-images.githubusercontent.com/62321033/79532284-d41bc800-809e-11ea-85e5-6642c4288892.png)
 
 **17. Menghapus Data**
+
 Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada **app.component.ts**. Sesuaikan kode sehigga menjadi seperti berikut:
 ![Screenshot_1](https://user-images.githubusercontent.com/62321033/79532559-b733c480-809f-11ea-9cc2-5c06f61e77c8.png)
 Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter `id data`.
