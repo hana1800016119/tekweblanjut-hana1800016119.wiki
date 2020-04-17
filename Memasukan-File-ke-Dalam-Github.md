@@ -4,7 +4,8 @@ Langkah - langkah :
 ![image](https://user-images.githubusercontent.com/62321033/79548931-67b1c080-80c0-11ea-9fcb-ce64845f26b5.png)
 
 2. Memasukan Git add untuk menambahkan file baru pada repository yang dipilih.
-![image](https://user-images.githubusercontent.com/62321033/79549144-c7a86700-80c0-11ea-92e7-3fe7bf8e708e.png)
+![image](https://user-images.githubusercontent.com/62321033/79552075-bc573a80-80c4-11ea-8ce0-41077dd382c4.png)
+
 
 3. Memasukan Git add . untuk memasukan file yang belum tersimpan dalam folder / folder yang telah diperbaharui.
 ![image](https://user-images.githubusercontent.com/62321033/79549511-46050900-80c1-11ea-9d5d-6e965afb32a2.png)
